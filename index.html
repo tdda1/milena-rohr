@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-BR" data-luz="apagada">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Milena Rohr | Mentora de empresários</title>
+<meta name="description" content="Mentoria, palestras, livros e a ALINHA, escola de formação empresarial. Menos achismo, mais clareza para decidir.">
+<meta property="og:title" content="Milena Rohr | Mentora de empresários">
+<meta property="og:description" content="Menos achismo. Mais clareza para decidir.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tdda1.github.io/milena-rohr/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#0a0604">
+<link rel="icon" href="assets/mr.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/retrato.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/bodoni.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/hanken.woff2" crossorigin>
+<script>try{var l=localStorage.getItem('luz');if(l)document.documentElement.dataset.luz=l}catch(e){}</script>
+<style>
+@font-face{font-family:Bod;src:url(assets/bodoni.woff2) format("woff2");font-weight:400 900;font-display:block}
+@font-face{font-family:Han;src:url(assets/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ouro:#dfae6c;--creme:#f8efe1;--preto:#0a0604;--fundo:#0a0604;--fundo2:#140b06;--tinta:#f8efe1;--suave:#d9c6aa;--acao:#eebd7b;--couro:#2b170c;--couro2:#170b05;--apagada:.2;--luzchao:rgb(236 176 104/.34)}
+[data-luz=acesa]{--fundo:#f7efe2;--fundo2:#efe3d0;--tinta:#25140a;--suave:#5d4731;--acao:#85551a;--couro:#6b4122;--couro2:#4a2a14;--apagada:.24;--luzchao:rgb(255 214 150/.9)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--fundo);-webkit-text-size-adjust:100%}
+body{color:var(--tinta);background:var(--fundo);font:400 17px/1.55 Han,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background .7s,color .7s}
+a{color:inherit;text-decoration:none}img{max-width:none}button{font:inherit;color:inherit}
+.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+.tela{position:relative;height:100svh;min-height:600px;overflow:hidden;isolation:isolate;background:var(--preto);color:var(--creme)}
+.vence .tela{position:sticky;top:0}.vence{height:250svh}
+/* a porta: medida em js, presa ao texto em qualquer tela */
+.portal{position:absolute;left:var(--px);top:var(--py);width:var(--pw);height:var(--ph);perspective:1500px;perspective-origin:50% 62%;transform-origin:50% 60%;will-change:transform}
+.portal::before,.portal::after{content:"";position:absolute;inset:-8px -8px 0;border:1.3px solid var(--ouro);border-bottom:0;border-radius:999px 999px 0 0}.portal::after{inset:-15px -15px 0;border-width:.8px;opacity:.55}
+.vaoG{position:absolute;inset:0;border-radius:999px 999px 0 0;overflow:hidden;background:#1a0d06}
+.luzG{position:absolute;inset:0;background:radial-gradient(74% 46% at 50% 66%,#ffd596,#e2934a 40%,#8a4a1c 74%,#4a2510)}
+.ela{position:absolute;left:calc(50% - var(--ew)*.5);bottom:calc(var(--ew)*-.025);width:var(--ew);height:auto}
+.vaoG::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,rgb(10 6 4/.92))}
+.folhaG{position:absolute;inset:0;border-radius:999px 999px 0 0;background:linear-gradient(96deg,#1a0c05,#33190b 34%,#1c0d06 78%,#0d0502);transform-origin:0 50%;transform:rotateY(var(--gira,var(--fim,-112deg)));box-shadow:inset -2px 0 0 #6b3d1b}
+.folhaG::before{content:"";position:absolute;inset:14px 14px 18px;border:1.2px solid rgb(223 174 108/.7);border-radius:999px 999px 0 0}.folhaG::after{content:"";position:absolute;right:20px;top:58%;width:8px;height:38px;border-radius:4px;background:linear-gradient(90deg,#f6d49c,#a8712f)}
+.reflexo{position:absolute;left:calc(var(--px) - var(--pw)*.5);top:calc(var(--py) + var(--ph) - 2px);width:calc(var(--pw)*2);height:300px;background:linear-gradient(rgb(226 138 62/.5),rgb(196 104 40/.16) 46%,rgb(160 80 30/0) 88%);clip-path:polygon(25% 0,75% 0,98% 100%,2% 100%);filter:blur(5px);transform-origin:50% 0}
+.frasel{position:absolute;z-index:5;left:24px;right:20px;top:50%;transform:translateY(-50%);color:#2a1206;font-family:Bod;font-variation-settings:'opsz' 30;font-weight:600;font-size:clamp(36px,10vw,50px);line-height:1.07;letter-spacing:-.012em;pointer-events:none;max-width:12.5em}.frasel .p{opacity:0}
+.clarao{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 70% at 50% 55%,#ffe2b0,#eeb068 50%,#c27a38);pointer-events:none;z-index:4}
+.p{opacity:var(--apagada)}.voz small{display:block;margin-top:14px;font:400 15px/1.4 Han;letter-spacing:0;color:var(--suave)}
+/* topo */
+.topo{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:max(18px,env(safe-area-inset-top)) 22px 0;z-index:20;pointer-events:none;color:var(--creme);transition:color .5s}
+.topo>*{pointer-events:auto;position:relative}
+.topo::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(var(--fundo) 66%,transparent);opacity:0;transition:opacity .4s}.claro.topo::before{opacity:1}
+.marca{display:flex;align-items:center;min-height:44px;min-width:50px}.marca svg{width:46px;height:auto;display:block;fill:currentColor;color:var(--ouro);transition:color .5s}
+.maos{display:flex;gap:6px;margin-right:-8px}
+.bt{display:grid;place-items:center;width:44px;height:44px;background:none;border:0;cursor:pointer}
+.menu i{display:block;width:24px;height:9px;border:solid var(--ouro);border-width:1.4px 0;transition:height .35s}
+.menu:hover i{height:13px}
+.lamp svg{width:22px;height:26px;fill:none;stroke:var(--ouro);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.lamp .fio{transition:opacity .3s}[data-luz=apagada] .lamp .raio{opacity:0}[data-luz=acesa] .lamp .bulbo{fill:#ffd391}
+.topo.passa::before{opacity:1;background:linear-gradient(#050302 60%,transparent)}
+.claro.topo{color:var(--tinta)}.topo.dia{color:#3a1d0b}.topo.dia .marca svg,.topo.dia .lamp svg,.topo.dia .menu i{color:#3a1d0b;stroke:#3a1d0b;border-color:#3a1d0b}[data-luz=acesa] .claro .marca svg{color:#85551a}[data-luz=acesa] .claro .menu i{border-color:#85551a}[data-luz=acesa] .claro .lamp svg{stroke:#85551a}
+.links{display:none}
+/* menu: a porta aberta */
+.sala{position:fixed;inset:0;z-index:30;background:radial-gradient(120% 80% at 86% 0,#4a2a14,#1a0d06 46%,#0a0604);color:var(--creme);clip-path:inset(18px 20px calc(100% - 60px) calc(100% - 52px) round 20px 20px 0 0);visibility:hidden;transition:clip-path .75s cubic-bezier(.7,0,.15,1),visibility 0s .75s;overflow:auto;overscroll-behavior:contain}
+.sala.aberta{clip-path:inset(0 round 0);visibility:visible;transition:clip-path .8s cubic-bezier(.7,0,.15,1),visibility 0s}
+.sala nav{min-height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:92px 24px 34px}
+.sala a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid rgb(223 174 108/.26);font-family:Bod;font-variation-settings:'opsz' 28;font-weight:560;font-size:27px;line-height:1.15}
+.sala a small{font:400 14px/1.3 Han;color:#d9c6aa;text-align:right}
+.sala .fecha{position:fixed;right:14px;top:max(18px,env(safe-area-inset-top));z-index:2;width:48px;height:48px}
+.fecha::before,.fecha::after{content:"";position:absolute;left:14px;top:23px;width:20px;height:1.4px;background:var(--ouro);transform:rotate(45deg)}.fecha::after{transform:rotate(-45deg)}
+/* texto da abertura */
+.txt{position:absolute;left:24px;right:20px;bottom:calc(26px + env(safe-area-inset-bottom));z-index:3}
+h1,h2,.voz p,.data b{font-family:Bod;letter-spacing:-.012em}
+h1{font-weight:500;line-height:.98;font-variation-settings:'opsz' 34}
+.a1{display:block;font-weight:400;font-size:clamp(35px,9.9vw,46px);color:#cdb79c;opacity:.78;filter:blur(2.3px)}
+.a2{display:block;font-weight:600;font-size:clamp(46px,13vw,60px);margin-top:.1em;color:#fff6e6}
+.sub{max-width:21em;margin-top:16px;color:#eadcc7;text-wrap:balance}.sub b{font-weight:600;color:#fff6e6}
+.entra{display:inline-flex;align-items:flex-end;gap:14px;margin-top:20px;min-height:52px}
+.entra span{font-family:Bod;font-variation-settings:'opsz' 18;font-weight:600;font-size:21px;line-height:1.15}
+.entra small{display:block;font:400 14.5px/1.35 Han;opacity:.86}
+:focus-visible{outline:2px solid var(--acao);outline-offset:6px;border-radius:4px}
+/* sessoes */
+section{position:relative;padding:96px 24px 0}
+h2{font-weight:600;font-variation-settings:'opsz' 34;font-size:clamp(38px,10.4vw,52px);line-height:1.02;text-wrap:balance}
+.intro{margin-top:14px;max-width:26em;color:var(--suave)}
+.nq,.trilha .nq{white-space:nowrap;color:inherit}
+.acao{display:inline-block;margin-top:20px;padding:10px 0;font-weight:600;color:var(--acao);background:linear-gradient(currentColor,currentColor) 0 calc(100% - 6px)/100% 1.3px no-repeat;transition:background-size .4s}
+.acao:hover{background-size:34% 1.3px}
+/* o teste dos 7 dias */
+.teste{position:relative;z-index:5;margin-top:-50vw;padding:calc(26vw + 20px) 0 90px;min-height:calc(88svh + 26vw);background:radial-gradient(120% 60% at 50% 0,#2a1509,#0d0704 60%,#0a0604);color:var(--creme);border-radius:50% 50% 0 0/50vw 50vw 0 0;overflow:clip;--tinta:#f8efe1;--suave:#d9c6aa;--acao:#eebd7b;--couro:#2b170c;--couro2:#170b05;--dw:150px;--dg:64px;display:flex;flex-direction:column}
+.sete{position:relative;padding-bottom:36px}
+.trilho{display:flex;gap:var(--dg);width:max-content;transform:translateX(var(--tx,0));transition:transform 1s cubic-bezier(.65,0,.2,1),gap 1s cubic-bezier(.65,0,.2,1)}
+.p7{width:var(--dw);text-align:center;transition:width 1s cubic-bezier(.65,0,.2,1),opacity .7s;position:relative}
+.p7 b{display:block;margin-top:12px;font:500 15px/1 Han;color:var(--suave);transition:color .5s}
+.vao7{display:block;position:relative;aspect-ratio:3/4.9;perspective:900px;perspective-origin:50% 100%}
+.vao7::before{content:"";position:absolute;inset:-6px -6px 0;border:1.1px solid var(--ouro);border-bottom:0;border-radius:999px 999px 0 0;opacity:calc(.4 + .6*var(--l,.0))}
+.vao7::after{content:"";position:absolute;left:0;right:0;top:100%;height:60px;left:-30%;right:-30%;background:radial-gradient(46% 100% at 50% 0,rgb(238 156 78/.6),rgb(200 104 40/0));opacity:var(--l,0);transition:opacity .8s;z-index:-1}
+.luz7{position:absolute;inset:0;border-radius:999px 999px 0 0;background:radial-gradient(86% 56% at 50% 92%,#fff0cf,#f0b365 46%,#9a5a22);opacity:calc(.05 + .95*var(--l,0));transition:opacity .8s}
+.p7 .folha{transform:rotateY(var(--g,0deg));transition:transform .95s cubic-bezier(.3,.9,.25,1)}
+.p7[data-r=a]{--l:1;--g:-104deg}.p7[data-r=b]{--l:.62;--g:-52deg}.p7[data-r=c]{--l:0;--g:0deg}.p7.vez{--l:.4;--g:-24deg}.p7.vez b{color:#ffe3b4}
+.p7[data-r=c] .folha{transition:transform .32s cubic-bezier(.6,0,1,.6)}.p7[data-r=c] .vao7{animation:bate .4s .28s}
+@keyframes bate{30%{transform:translateX(-4px)}60%{transform:translateX(4px)}}
+.teste[data-fase=inicio] .p7,.teste[data-fase=fim] .p7{--dw:min(11.6vw,46px)}.teste[data-fase=inicio] .trilho,.teste[data-fase=fim] .trilho{--dg:min(2.4vw,10px)}
+.teste[data-fase=inicio] .p7{--l:.85;--g:-100deg}.teste:not([data-fase=dia]) .folha::before{inset:3px 3px 4px;box-shadow:none}.teste:not([data-fase=dia]) .folha::after{right:5px;width:3px;height:11px}
+.cx{padding:0 24px;width:100%;max-width:640px;margin:30px auto 0}
+.teste h2{font-size:clamp(31px,8.5vw,44px);line-height:1.06;outline:0}.teste[data-fase=fim] h2{font-size:clamp(40px,11.4vw,60px)}
+.opc{margin-top:22px}
+.op{display:flex;align-items:flex-end;gap:15px;width:100%;min-height:62px;padding:13px 0;background:none;border:0;border-top:1px solid rgb(223 174 108/.36);color:inherit;text-align:left;cursor:pointer;font-family:Bod;font-variation-settings:'opsz' 22;font-weight:600;font-size:22px;line-height:1.15}.op:last-child{border-bottom:1px solid rgb(223 174 108/.36)}
+.op small{display:block;margin-top:3px;font:400 14.5px/1.3 Han;color:var(--suave)}
+.volta{margin-top:12px;padding:12px 0;background:none;border:0;color:var(--suave);font-size:15.5px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.vai{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 20px}.vai .acao{margin:0 0 2px;font-size:16.5px}
+@media (min-width:900px){.frasel{left:max(56px,calc(50vw - 560px));font-size:clamp(60px,6vw,100px)}.teste{margin-top:-16vw;padding:150px 0 130px;min-height:112vh;border-radius:50% 50% 0 0/16vw 16vw 0 0;--dw:190px;--dg:120px}.teste[data-fase=inicio] .p7,.teste[data-fase=fim] .p7{--dw:84px}.teste[data-fase=inicio] .trilho,.teste[data-fase=fim] .trilho{--dg:26px}.cx{max-width:860px;margin-top:50px}.teste h2{font-size:clamp(44px,4vw,64px)}.teste[data-fase=fim] h2{font-size:clamp(64px,6vw,96px)}.teste[data-fase=dia] .opc{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.teste[data-fase=dia] .op{border-bottom:1px solid rgb(223 174 108/.36)}.op{font-size:24px}.p7 b{font-size:18px}}
+@media (max-width:899px){.tela.lado .txt{left:clamp(24px,5.4vw,48px);right:auto;width:47%;bottom:9%}.tela.lado .a1{font-size:clamp(27px,4.700vw,42px)}.tela.lado .a2{font-size:clamp(35px,6.2vw,56px)}.tela.lado .sub{font-size:17px}}
+@media (min-width:900px){.vai{gap:4px 34px}}
+@media (min-width:600px) and (max-width:899px){.teste{margin-top:-30vw;border-radius:50% 50% 0 0/30vw 30vw 0 0;padding-top:20vw}.teste[data-fase=inicio] .p7,.teste[data-fase=fim] .p7{--dw:62px}.teste[data-fase=inicio] .trilho,.teste[data-fase=fim] .trilho{--dg:18px}.cx{margin-top:40px}}
+/* portas */
+.corredor{display:grid;grid-template-columns:1fr 1fr;gap:46px 20px;margin-top:44px}
+.porta{display:block;position:relative}
+.porta:nth-child(even){margin-top:52px}.porta:nth-child(odd):nth-child(n+3){margin-top:-52px}
+.vao{display:block;position:relative;aspect-ratio:3/4.7;perspective:1150px;perspective-origin:50% 100%}
+.vao::before{content:"";position:absolute;inset:-7px -7px 0;border:1.1px solid var(--ouro);border-bottom:0;border-radius:999px 999px 0 0}
+.vao::after{content:"";position:absolute;left:-7px;right:-12%;top:100%;height:46px;background:linear-gradient(100deg,var(--luzchao),transparent 82%);clip-path:polygon(6% 0,92% 0,100% 100%,22% 100%);opacity:var(--luz,0);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+.dentro{position:absolute;inset:0;border-radius:999px 999px 0 0;overflow:hidden;background:#000}
+.dentro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(calc(.35 + .65*var(--luz,0)));transform:scale(calc(1.16 - .12*var(--luz,0)))}
+.dentro::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 34px rgb(0 0 0/.5);border-radius:inherit}
+.folha{position:absolute;inset:0;border-radius:999px 999px 0 0;background:linear-gradient(96deg,var(--couro2),var(--couro) 34%,var(--couro2) 78%,#0b0502);transform-origin:0 50%;transform:rotateY(calc(-97deg*var(--luz,0)));transition:transform .5s cubic-bezier(.2,.8,.2,1);backface-visibility:visible}
+.folha::before{content:"";position:absolute;inset:9px 9px 12px;border:1px solid rgb(223 174 108/.62);border-radius:999px 999px 0 0;box-shadow:inset 0 0 0 5px transparent,inset 0 0 0 6px rgb(223 174 108/.3)}
+.folha::after{content:"";position:absolute;right:13px;top:58%;width:6px;height:26px;border-radius:3px;background:linear-gradient(90deg,#f6d49c,#a8712f)}
+.porta:hover .folha,.porta:focus-visible .folha{transform:rotateY(-106deg)}
+.rot{display:block;position:relative;padding-top:22px;z-index:1}
+.rot b{display:block;font-family:Bod;font-variation-settings:'opsz' 28;font-weight:620;font-size:25px;line-height:1.1}
+.rot span{display:block;margin-top:6px;font-size:15px;line-height:1.38;color:var(--suave)}
+.rot i{display:inline-block;margin-top:8px;padding-bottom:4px;font-style:normal;font-weight:600;font-size:15.5px;color:var(--acao);border-bottom:1.3px solid currentColor}
+/* video e aula */
+.cena{display:grid;gap:30px}
+.quadro{position:relative;display:block}
+.quadro .img{display:block;position:relative;overflow:hidden;border-radius:4px}
+.quadro img{display:block;width:100%;height:auto;transform:scale(1.08) translateY(var(--py,0))}
+.quadro::before{content:"";position:absolute;inset:-9px 9px 9px -9px;border:1.1px solid var(--ouro);border-radius:6px;pointer-events:none}
+.toca{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:12px;color:#fff6e6;font-weight:600;font-size:15.5px;text-shadow:0 1px 12px #000}
+.toca svg{width:48px;height:48px;fill:none;stroke:#ffe3b4;stroke-width:1.4}.toca svg path{fill:#ffe3b4;stroke:none}
+.veu::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgb(10 6 4/.8))}
+.voz p{font-variation-settings:'opsz' 30;font-weight:560;font-size:clamp(30px,8.2vw,42px);line-height:1.12}
+/* quem e */
+.arcofoto{position:relative;width:min(56vw,250px);margin:0 auto 0 0}
+.arcofoto .img{display:block;overflow:hidden;border-radius:999px 999px 0 0;aspect-ratio:540/840}
+.arcofoto .img{background:#1a0e07}.arcofoto img{display:block;width:100%;height:100%;object-fit:cover;object-position:88% 0}
+.portal,.reflexo{pointer-events:none}
+.arcofoto::before{content:"";position:absolute;inset:-9px -9px 0;border:1.1px solid var(--ouro);border-bottom:0;border-radius:999px 999px 0 0}
+.arcofoto::after{content:"";position:absolute;inset:-9px -19px 0 1px;border:.8px solid var(--ouro);opacity:.55;border-bottom:0;border-radius:999px 999px 0 0}
+.trilha{list-style:none;padding:0;margin-top:34px}
+.trilha li{position:relative;padding:16px 0 18px;opacity:.34;transition:opacity .6s}
+.trilha li::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--ouro);opacity:.4}
+.trilha li::after{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--ouro);transform:scaleX(0);transform-origin:0;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.trilha li.on{opacity:1}.trilha li.on::after{transform:none}
+.trilha b{display:block;font-family:Bod;font-variation-settings:'opsz' 24;font-weight:620;font-size:22px;line-height:1.18}
+.trilha span{color:var(--suave)}
+/* data */
+.data{display:grid;gap:22px}
+.data .n{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.data b{font-weight:600;font-variation-settings:'opsz' 60;font-size:clamp(150px,46vw,240px);line-height:.8;letter-spacing:-.05em;background:linear-gradient(100deg,var(--tinta) calc(var(--v,0)*150% - 50%),#ffe2b0 calc(var(--v,0)*150% - 26%),#dd9f55 calc(var(--v,0)*150% - 10%),var(--couro) calc(var(--v,0)*150%));-webkit-background-clip:text;background-clip:text;color:transparent;padding:.06em .06em .1em 0}
+.data .n span{font-family:Bod;font-variation-settings:'opsz' 28;font-weight:560;font-size:27px;line-height:1.1}
+/* livro */
+.estante{display:grid;gap:34px}
+.livro{position:relative;width:min(78vw,340px);margin:0 auto}
+.livro .img{display:block;overflow:hidden;border-radius:999px 999px 0 0;aspect-ratio:920/1240;background:#0c0a09}
+.livro img{position:absolute;left:0;bottom:0;width:100%;height:auto}
+.livro .img{position:relative}
+.livro::before{content:"";position:absolute;inset:-9px -9px 0;border:1.1px solid var(--ouro);border-bottom:0;border-radius:999px 999px 0 0}
+/* fecho */
+.fecho{padding-bottom:40px;margin-top:110px;background:var(--fundo2);padding-top:90px}
+.lista{margin-top:44px;border-top:1px solid rgb(223 174 108/.4)}
+.lista a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid rgb(223 174 108/.4);font-weight:600}
+.lista a small{font-weight:400;font-size:14.5px;color:var(--suave);text-align:right}
+.pe{margin-top:34px;font-size:14px;color:var(--suave)}
+@media (max-height:700px) and (max-width:899px){.a1{font-size:31px}.a2{font-size:40px}.sub{font-size:16px;margin-top:11px;line-height:1.42}.entra{margin-top:12px}}
+@media (min-width:600px) and (max-width:899px){.txt,.fala{left:48px;right:48px;bottom:56px}.a1{font-size:52px}.a2{font-size:68px}.sub{font-size:20px}.topo{padding:26px 44px 0}section{padding:120px 48px 0}.corredor{gap:60px 48px}.fala{font-size:42px}.cena{grid-template-columns:1fr 1fr;align-items:end}.quem .duo{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start}}
+@media (min-width:900px){
+  body{font-size:19px}
+  .topo{padding:30px 56px 0}.marca svg{width:62px}.maos{gap:22px;align-items:center}
+  .links{display:flex;gap:34px;font-size:16.5px}.links a{padding:10px 0;background:linear-gradient(var(--ouro),var(--ouro)) 0 calc(100% - 6px)/0 1.2px no-repeat;transition:background-size .4s}.links a:hover{background-size:100% 1.2px}
+  .txt{left:56px;right:auto;bottom:clamp(48px,9vh,96px);width:min(47vw,720px)}
+  h1{font-variation-settings:'opsz' 60}.a1{font-size:clamp(50px,5vw,84px)}.a2{font-size:clamp(66px,7vw,118px)}
+  .sub{font-size:19px;margin-top:26px;max-width:25em}
+  .entra{margin-top:30px}.entra span{font-size:24px}
+  .palco::after{background:linear-gradient(90deg,transparent 40%,rgb(5 3 2/.7) 62%)}
+  .fala{left:auto;right:6vw;bottom:auto;top:50%;transform:translateY(-50%);width:min(44vw,680px);font-size:clamp(36px,3.5vw,58px);line-height:1.12}
+  .fala small,.voz small{font-size:16.5px}
+  section{padding:170px max(56px,calc(50vw - 620px)) 0}
+  h2{font-size:clamp(54px,5vw,82px);font-variation-settings:'opsz' 60}
+  .corredor{grid-template-columns:repeat(4,1fr);gap:64px;margin-top:120px}
+  .porta:nth-child(n){margin-top:0}.porta:nth-child(2){margin-top:70px}.porta:nth-child(3){margin-top:26px}.porta:nth-child(4){margin-top:96px}
+  .vao{perspective:2000px}.rot b{font-size:31px}.rot span{font-size:17px}.rot i{font-size:17px}
+  .cena{grid-template-columns:minmax(0,370px) 1fr;gap:90px;align-items:center}
+  .cena.inv{grid-template-columns:1fr minmax(0,440px)}.cena.inv .quadro{order:2}
+  .voz p{font-size:clamp(40px,3.7vw,60px)}
+  .quem .duo{display:grid;grid-template-columns:300px 1fr;gap:90px;align-items:start}.arcofoto{width:270px;position:sticky;top:120px}
+  .trilha{display:grid;grid-template-columns:1fr 1fr;gap:12px 50px;margin-top:50px}.trilha b{font-size:25px}
+  .data{grid-template-columns:1fr minmax(0,440px);gap:80px;align-items:end}.data b{font-size:clamp(240px,24vw,380px)}.data .n span{font-size:36px}
+  .estante{grid-template-columns:minmax(0,400px) 1fr;gap:90px;align-items:end}.livro{width:400px}
+  .sala nav{padding:110px max(56px,calc(50vw - 420px)) 60px}.sala a{font-size:38px}.sala a small{font-size:16px}.sala .fecha{right:48px;top:30px}
+  .fecho{margin-top:180px;padding-top:130px}.fecho .duo{display:grid;grid-template-columns:1fr 1fr;gap:80px}.lista{margin-top:0}
+}
+@media (max-height:520px) and (orientation:landscape){.tela{min-height:0}.a1{font-size:26px}.a2{font-size:36px}.sub{font-size:15px;margin-top:8px}.entra{margin-top:8px;min-height:46px}.fala{font-size:23px;left:48vw;bottom:auto;top:50%;transform:translateY(-50%)}.txt{left:28px;right:46vw;bottom:18px}.sub{max-width:none;line-height:1.35}.topo{padding:8px 22px 0}section{padding:80px 28px 0}.corredor{grid-template-columns:repeat(4,1fr);gap:30px}.porta:nth-child(n){margin-top:0}.cena,.estante{grid-template-columns:1fr 1fr;align-items:center}.quadro{max-width:300px}.quem .duo{display:grid;grid-template-columns:230px 1fr;gap:44px;align-items:start}.arcofoto{width:220px}.livro{width:240px}h2{font-size:36px}.voz p{font-size:25px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.teste{margin-top:0!important}.vence{height:auto}.vence .tela{position:relative}.p,.fala .p{opacity:1}.porta{--luz:1}.trilha li{opacity:1}.trilha li::after{transform:none}.data b{--v:1}}
+</style>
+</head>
+<body>
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Milena Rohr, início"><svg viewBox="96 66 722 420"><path class="m1" d="M104 72H217L341 375L453 97Q457 82 452 72H470V88L313 479H309L163 122V446Q164 466 217 471V480H97V471Q151 466 152 446V108Q144 82 104 79Z"/><path class="h" d="M457 72H525V446Q527 466 562 471V480H408V471Q455 466 457 446Z"/><path class="r1" fill-rule="evenodd" d="M525 72H618C696 72 739 116 739 176C739 236 700 276 628 284C682 292 699 334 727 402C746 450 768 470 812 473V480H752C704 480 684 458 662 402C640 342 634 287 596 287H525V273H590C644 273 668 236 668 176C668 116 642 83 596 83H525Z"/></svg></a>
+  <div class="maos">
+    <nav class="links" aria-label="Principal"><a href="#teste">Teste dos 7 dias</a><a href="#portas">Links</a><a href="#quem">Quem é</a><a href="#alinha">ALINHA</a><a href="#livros">Livros</a></nav>
+    <button class="bt lamp" id="lamp" aria-label="Acender a luz: tema claro"><svg viewBox="0 0 22 26"><path class="bulbo" d="M11 4.5a6.2 6.2 0 0 1 3.6 11.2c-.7.6-1 1.1-1 2H8.400c0-.9-.3-1.4-1-2A6.2 6.2 0 0 1 11 4.500Z"/><path d="M8.6 20.500h4.800M9.5 23h3"/><path class="raio" d="M11 .7v1.200M1.5 10.500h1.300M19.2 10.500h1.300M4 3.700l.9.900M18 3.700l-.9.9"/></svg></button>
+    <button class="bt menu" id="abre" aria-label="Abrir todos os links" aria-expanded="false" aria-controls="sala"><i></i></button>
+  </div>
+</header>
+
+<div class="sala" id="sala" role="dialog" aria-modal="true" aria-label="Todos os links">
+  <button class="bt fecha" id="fecha" aria-label="Fechar"></button>
+  <nav>
+    <a href="#teste">Teste dos 7 dias <small>a sua empresa anda sem você?</small></a>
+    <a href="https://ig.me/m/milenarohrmentora" target="_blank" rel="noopener">Conversar <small>direct da Milena</small></a>
+    <a href="https://chat.whatsapp.com/Lx3Wn1Al0AQHMWDKHVc8B0" target="_blank" rel="noopener">ALINHA <small>grupo das aulas, no WhatsApp</small></a>
+    <a href="https://ig.me/m/milenarohrmentora?ref=mentoria" target="_blank" rel="noopener">Mentoria <small>pelo direct</small></a>
+    <a href="https://ig.me/m/milenarohrmentora?ref=palestra" target="_blank" rel="noopener">Palestras <small>pelo direct</small></a>
+    <a href="https://go.hotmart.com/I107614484T?dp=1" target="_blank" rel="noopener">Livros e e-books <small>Hotmart</small></a>
+    <a href="https://www.instagram.com/milenarohrmentora/" target="_blank" rel="noopener">Instagram <small>@milenarohrmentora</small></a>
+    <a href="https://jornalfatosenoticias.com.br/index.php/author/milena-rhor/" target="_blank" rel="noopener">Coluna no jornal <small>Fatos e Notícias</small></a>
+  </nav>
+</div>
+
+<main>
+<div class="vence" id="inicio">
+<div class="tela" id="tela">
+  <div class="reflexo" id="reflexo"></div>
+  <div class="portal" id="portal"><div class="vaoG"><div class="luzG"></div><img class="ela" id="ela" src="assets/retrato.webp" alt="Milena Rohr de blazer preto, em pé na porta aberta" width="1004" height="1006" fetchpriority="high"></div><span class="folhaG" id="folhaG" aria-hidden="true"></span></div>
+  <div class="txt">
+    <h1><span class="a1">Menos achismo.</span> <span class="a2">Mais clareza para&nbsp;decidir.</span></h1>
+    <p class="sub"><b>Milena Rohr.</b> Há mais de 10 anos ao lado de quem tem empresa, na mentoria, na gestão e no palco.</p>
+    <div class="vai"><a class="entra" href="#teste"><span>Teste dos 7 dias<small>sua empresa anda sem você?</small></span></a><a class="acao" href="#portas">Ver os links</a></div>
+  </div>
+  <div class="clarao" id="clarao"></div>
+  <blockquote class="frasel" id="frasel"><span class="p">“Uma</span> <span class="p">empresa</span> <span class="p">não</span> <span class="p">cresce</span> <span class="p">porque</span> <span class="p">o</span> <span class="p">dono</span> <span class="p">está</span> <span class="p">trabalhando</span> <span class="p">mais.”</span></blockquote>
+</div>
+</div>
+
+<section class="teste" id="teste" data-fase="inicio">
+  <div class="sete" id="sete" aria-hidden="true"><div class="trilho" id="trilho"><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>seg</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>ter</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>qua</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>qui</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>sex</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>sáb</b></div><div class="p7"><span class="vao7"><span class="luz7"></span><span class="folha"></span></span><b>dom</b></div></div></div>
+  <div class="cx">
+    <h2 id="perg" tabindex="-1">“Se você parar de trabalhar por sete dias, a sua empresa ainda vai continuar funcionando?”</h2>
+    <p class="intro" id="expl">É a pergunta da Milena para todo dono de empresa. São sete dias, com uma situação em cada um.</p>
+    <div class="opc" id="opc"><button type="button" class="op" data-v="ir">Começar pela segunda</button></div>
+    <button type="button" class="volta" id="volta" hidden>Voltar um dia</button>
+  </div>
+</section>
+
+<section id="portas">
+  <h2>Por qual porta você quer entrar?</h2>
+  <div class="corredor">
+    <a class="porta" href="https://chat.whatsapp.com/Lx3Wn1Al0AQHMWDKHVc8B0" target="_blank" rel="noopener">
+      <span class="vao"><span class="dentro"><img src="assets/pb-evento.webp" alt="Milena Rohr sorrindo, de vestido" loading="lazy" style="object-position:50% 0"></span><span class="folha" aria-hidden="true"></span></span>
+      <span class="rot"><b>ALINHA</b><span>Aula aberta toda semana</span><i>Entrar no grupo</i></span></a>
+    <a class="porta" href="https://ig.me/m/milenarohrmentora?ref=mentoria" target="_blank" rel="noopener">
+      <span class="vao"><span class="dentro"><img src="assets/pb-rosa.webp" alt="Milena Rohr à mesa, de blazer claro" loading="lazy" style="object-position:40% 0"></span><span class="folha" aria-hidden="true"></span></span>
+      <span class="rot"><b>Mentoria</b><span>Para quem quer a empresa andando sem depender do dono</span><i>Falar da mentoria</i></span></a>
+    <a class="porta" href="https://ig.me/m/milenarohrmentora?ref=palestra" target="_blank" rel="noopener">
+      <span class="vao"><span class="dentro"><img src="assets/pb-palco.webp" alt="Milena Rohr no palco, sob o refletor" loading="lazy" style="object-position:50% 0"></span><span class="folha" aria-hidden="true"></span></span>
+      <span class="rot"><b>Palestras</b><span>Vendas e negociação</span><i>Levar ao meu evento</i></span></a>
+    <a class="porta" href="https://go.hotmart.com/I107614484T?dp=1" target="_blank" rel="noopener">
+      <span class="vao"><span class="dentro"><img src="assets/livro.webp" alt="Livro O Fim do Achismo, de Milena Rohr" loading="lazy" style="object-position:62% 40%"></span><span class="folha" aria-hidden="true"></span></span>
+      <span class="rot"><b>Livros</b><span>3 livros e uma biblioteca com 10 e‑books</span><i>Abrir a biblioteca</i></span></a>
+  </div>
+</section>
+
+<section id="pergunta">
+  <div class="cena">
+    <a class="quadro" href="https://www.instagram.com/reel/Dg5HNGAu9Wl/" target="_blank" rel="noopener"><span class="img veu"><img src="assets/pb-video.webp" alt="Milena Rohr sentada, falando para a câmera" width="720" height="900" loading="lazy"></span><span class="toca"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M20 16.500v15l12-7.500z"/></svg>Assistir, 40 segundos</span></a>
+    <blockquote class="voz"><p><span class="p">“Você</span> <span class="p">construiu</span> <span class="p">uma</span> <span class="p">empresa</span> <span class="p">ou</span> <span class="p">um</span> <span class="p">emprego</span> <span class="p">para</span> <span class="p">você?”</span></p><small>Milena, no vídeo de 20 de dezembro</small></blockquote>
+  </div>
+</section>
+
+<section id="quem" class="quem">
+  <div class="duo">
+    <div class="arcofoto"><span class="img"><img src="assets/pb-esc.webp" alt="Milena Rohr sorrindo, de blusa clara" width="662" height="628" loading="lazy"></span></div>
+    <div>
+      <h2 style="margin-top:36px">Prazer, eu sou a Milena Rohr.</h2>
+      <p class="intro">“Gosto de vida leve e de empresa bem cuidada. Há mais de 10 anos acompanho empresários de perto, na consultoria, na gestão, nas mentorias e nos palcos, ajudando cada um a decidir com clareza e crescer com estratégia.”</p>
+      <ul class="trilha">
+        <li><b>ALINHA</b><span>Escola de formação empresarial, com Rafaela Schmidt. É onde ela ensina a metodologia que criou.</span></li>
+        <li><b>Novarys</b><span>Sócia-diretora da marca capixaba de nutracêuticos, lançada em 2026.</span></li>
+        <li><b>3 livros e 10 <span class="nq">e-books</span></b><span>O mais recente é “O Fim do Achismo”.</span></li>
+        <li><b>Palco</b><span>Falou de vendas e negociação no FENARQ Design Summit 2026.</span></li>
+        <li><b>Jornal Fatos e Notícias</b><span>Colunista de negócios, com artigos assinados.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="aula">
+  <div class="cena inv">
+    <a class="quadro" href="https://www.instagram.com/reel/Dg5D8P3R8C8/" target="_blank" rel="noopener"><span class="img veu"><img src="assets/milena.webp" alt="Retrato de Milena Rohr em preto e branco, bem de perto" width="1024" height="1528" style="aspect-ratio:1/1.12;object-fit:cover;object-position:50% 34%" loading="lazy"></span><span class="toca"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M20 16.500v15l12-7.500z"/></svg>Assistir, 1 min 20</span></a>
+    <blockquote class="voz"><p><span class="p">“Determinação</span> <span class="p">é</span> <span class="p">cumprir</span> <span class="p">a</span> <span class="p">palavra</span> <span class="p">que</span> <span class="p">você</span> <span class="p">deu</span> <span class="p">a</span> <span class="p">si</span> <span class="p">mesmo,</span> <span class="p">mesmo</span> <span class="p">naquele</span> <span class="p">dia</span> <span class="p">em</span> <span class="p">que</span> <span class="p">você</span> <span class="p">não</span> <span class="p">está</span> <span class="p">animado.”</span></p><small>Milena, no post de 13 de dezembro</small></blockquote>
+  </div>
+</section>
+
+<section id="alinha">
+  <div class="data">
+    <div>
+      <p class="intro" style="margin:0 0 26px">Próximo encontro da ALINHA</p>
+      <div class="n"><b>28</b><span>de janeiro,<br>quinta-feira</span></div>
+    </div>
+    <div>
+      <h2 style="font-size:clamp(30px,8vw,46px)">Workshop na Grande Vitória e online.</h2>
+      <p class="intro">“Hoje estou construindo a ALINHA, nossa escola de formação empresarial, onde ensino a metodologia que criei.” Antes dele, toda semana tem aula aberta.</p>
+      <a class="acao" href="https://chat.whatsapp.com/Lx3Wn1Al0AQHMWDKHVc8B0" target="_blank" rel="noopener">Entrar no grupo das aulas</a>
+    </div>
+  </div>
+</section>
+
+<section id="livros">
+  <div class="estante">
+    <div class="livro"><span class="img"><img src="assets/livro.webp" alt="Capa do livro O Fim do Achismo, gestão estratégica com método, não com sorte" width="920" height="1155" loading="lazy"></span></div>
+    <div>
+      <h2>O Fim do Achismo</h2>
+      <p class="intro">Gestão estratégica com método, não com sorte. Ferramentas e táticas para o planejamento, com exercícios para aplicar no seu negócio. A biblioteca ainda tem 10 <span class="nq">e-books</span>.</p>
+      <a class="acao" href="https://go.hotmart.com/I107614484T?dp=1" target="_blank" rel="noopener">Ver o livro e os e-books</a>
+    </div>
+  </div>
+</section>
+
+<section id="quemvive">
+  <blockquote class="voz"><p><span class="p">“Você</span> <span class="p">não</span> <span class="p">transforma</span> <span class="p">apenas</span> <span class="p">negócios,</span> <span class="p">você</span> <span class="p">transforma</span> <span class="p">pessoas.</span> <span class="p">E</span> <span class="p">eu</span> <span class="p">sou</span> <span class="p">testemunha</span> <span class="p">disso!”</span></p><small>Carol Rosário, empreendedora</small></blockquote>
+</section>
+
+<section class="fecho" id="fim">
+  <div class="duo">
+    <div>
+      <h2>A porta está aberta.</h2>
+      <p class="intro">Conte em uma frase o que está travando a sua empresa hoje.</p>
+      <a class="entra" href="https://ig.me/m/milenarohrmentora" target="_blank" rel="noopener"><span>Mandar mensagem<small>direto para a Milena</small></span></a>
+    </div>
+    <nav class="lista" aria-label="Outros links">
+      <a href="https://www.instagram.com/milenarohrmentora/" target="_blank" rel="noopener">Instagram <small>@milenarohrmentora</small></a>
+      <a href="https://www.instagram.com/alinhaformacaoempresarial/" target="_blank" rel="noopener">Instagram da ALINHA <small>@alinhaformacaoempresarial</small></a>
+      <a href="https://jornalfatosenoticias.com.br/index.php/author/milena-rhor/" target="_blank" rel="noopener">Coluna no jornal <small>Fatos e Notícias</small></a>
+    </nav>
+  </div>
+  <p class="pe">Grande Vitória, Espírito Santo</p>
+</section>
+</main>
+<script src="js/lib/gsap.min.js"></script>
+<script src="js/lib/ScrollTrigger.min.js"></script>
+<script src="js/lib/lenis.min.js"></script>
+<script src="js/pagina.js"></script>
+</body>
+</html>
