@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Painel | Milena Rohr</title>
+<meta name="theme-color" content="#0a0604">
+<link rel="icon" href="../assets/mr.svg" type="image/svg+xml">
+<link rel="stylesheet" href="painel.css">
+</head>
+<body data-tela="entrar">
+<section class="entrar" id="entrar">
+  <form id="fentrar" novalidate>
+    <h1 id="etitulo">Sua página, do seu jeito.</h1>
+    <p id="etexto">Entre para trocar textos, fotos e links.</p>
+    <label id="lemail">E-mail<input id="email" type="email" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false"></label>
+    <label><span id="rsenha">Senha</span><input id="senha" type="password" autocomplete="current-password"></label>
+    <p class="aviso" id="eaviso" role="alert"></p>
+    <button class="forte" id="ebotao">Entrar</button>
+    <button type="button" class="leve" id="esqueci">Esqueci a senha</button>
+  </form>
+</section>
+
+<div class="mesa" id="mesa" hidden>
+  <header>
+    <b>Milena Rohr</b>
+    <nav aria-label="Modo"><button type="button" data-aba="editar" aria-pressed="true">Editar</button><button type="button" data-aba="ver" aria-pressed="false">Ver a página</button></nav>
+    <button type="button" class="leve" id="sair">Sair</button>
+  </header>
+  <main id="editor"></main>
+  <aside id="previa" aria-label="Como a página vai ficar"><iframe id="quadro" title="Prévia da página"></iframe></aside>
+  <footer>
+    <p id="nota" role="status"></p>
+    <button type="button" class="leve" id="descarta" hidden>Descartar</button>
+    <button type="button" class="forte" id="publicar" disabled>Publicar</button>
+  </footer>
+</div>
+<script src="../js/base.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>
